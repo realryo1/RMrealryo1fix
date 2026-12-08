@@ -40,7 +40,7 @@ EvolutionX（2026-10-10）で、GPS が測位しない問題、インカメラ�
 
 ## 音声（音ゲーの遅延）
 
-この ROM の音声 HAL 設定 `/vendor/etc/audio/sku_canoe/audio_module_config_primary.xml` には、超低遅延の出力 `raw_out`（FAST|RAW）がありません。アプリが FAST|RAW を要求しても、1 段遅い `low_latency_out` に乗ります。純正 ROM の設定にもありません。モジュールは `raw_out` を足した設定を bind mount します。スピーカー、有線ヘッドセット、USB オーディオのルートに足しています。
+この ROM の音声 HAL 設定 `/vendor/etc/audio/sku_canoe/audio_module_config_primary.xml` には、超低遅延の出力 `raw_out`（FAST|RAW）がありません。アプリが FAST|RAW を要求しても、1 段遅い `low_latency_out` に乗ります。純正 ROM の設定にもありません。モジュールは `raw_out` を足した設定を bind mount します。スピーカー、有線ヘッドセット、USB オーディオ、HDMI 出力のルートに足しています。
 
 プロジェクトセカイ（ray）で、画面を叩いてから SE が鳴るまでを PC のマイクで測りました。
 
