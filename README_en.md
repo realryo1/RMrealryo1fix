@@ -14,21 +14,15 @@ The GPS, low-latency audio output (`raw_out`) and reverse wireless charging fixe
 | Rhythm-game audio lag (no `raw_out`) | Fixed in the ROM. The HDMI route has it too (not measured yet) |
 | Reverse wireless charging unavailable | Fixed in the ROM (PowerShare tile) |
 | Front-camera photos tinted green | **Open.** Not in the ROM |
-| WebView renders blank (kernel baseband_guard) | Worked around with a NOBBG kernel. Comes back after a ROM update |
-| Chrome stuck on a grey loading screen | Fixed by setting `umount_modules=false` in Chrome's KernelSU profile |
-| KernelSU manager reports "outdated" | Fixed by switching to the CI build (uapi 6) |
-
-What happened during the update to the 12/08 build is written up (in Japanese) in [`docs/rom_20261208.md`](./docs/rom_20261208.md).
 
 ## Open issues
 
 - **Front-camera green tint:** `com.qti.feature2.gs.sm8850.so` in the 12/08 build is identical to the 10/10 build and unpatched. The v4.0 module's patch ([`archive/module/apply.sh`](./archive/module/apply.sh)) still applies. Cause and fix: [`docs/frontcam_handoff.md`](./docs/frontcam_handoff.md).
-- **WebView (baseband_guard):** the next ROM update rewrites `boot_a`, and WebView goes blank again. Until the kernel ships with `bbg:false`, check after every update.
 - **HDMI output latency:** the 12/08 build adds `raw_out` to the `hdmi_out` route. Latency over HDMI has not been measured yet. Measurement scripts are in [`scripts/audio/`](./scripts/audio/).
 
 ## Contents
 
-- `docs/` … current notes: the 12/08 update and the front camera
+- `docs/` … current notes
 - `scripts/` … `super.img` diffing, camera and audio measurement. ROM images are not included
 - `archive/` … resolved work: the v4.0 module source and ZIP, the READMEs from that time, the GPS / camera / reverse-charging / audio logs, and the config files extracted during the GPS investigation. Index: [`archive/README.md`](./archive/README.md)
 
