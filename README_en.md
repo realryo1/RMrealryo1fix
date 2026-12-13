@@ -12,7 +12,7 @@ The GPS, low-latency audio output (`raw_out`) and reverse wireless charging fixe
 |---|---|
 | GPS never gets a fix (duplicate `xtra-daemon`) | Fixed in the ROM |
 | Rhythm-game audio lag (no `raw_out`) | Fixed in the ROM. The HDMI route has it too (not measured yet) |
-| Reverse wireless charging unavailable | Fixed in the ROM (PowerShare tile) |
+| Reverse wireless charging unavailable | Fixed in the ROM (PowerShare tile). The quick-settings tile has issues (out of scope for this repository) |
 | Front-camera photos tinted green | **Open.** Not in the ROM |
 
 ## Open issues
