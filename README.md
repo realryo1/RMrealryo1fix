@@ -11,14 +11,14 @@ RedMagic 11 Pro（`NX809J`）で EvolutionX A17 を使うときの不具合の�
 | 項目 | 状態 |
 |---|---|
 | GPS が測位しない（`xtra-daemon` の二重起動） | ROM で修正済み |
-| 音ゲーの音の遅れ（`raw_out` が無い） | ROM で修正済み。HDMI 出力のルートにも入った（実測はまだ） |
+| 音ゲーの音の遅れ（`raw_out` が無い） | スピーカー、有線、USB は ROM で修正済み。**HDMI 出力は ROM に入っていない** |
 | ワイヤレス逆充電が使えない | ROM で修正済み（PowerShare タイル）。ただしクイック設定タイルに問題あり（このリポジトリの対応範囲外） |
 | インカメラ写真の緑被り | **未解決。** ROM には入っていない |
 
 ## 未解決のこと
 
 - **インカメラ写真の緑被り:** 12/08 ビルドの `com.qti.feature2.gs.sm8850.so` は 10/10 ビルドと同じで、未パッチです。v4.0 モジュールのパッチ（[`archive/module/apply.sh`](./archive/module/apply.sh)）はそのまま当たります。原因と修正は [`docs/frontcam_handoff.md`](./docs/frontcam_handoff.md) にあります。
-- **HDMI 出力の遅延:** 12/08 ビルドでは `hdmi_out` のルートに `raw_out` が入りました。HDMI での遅延はまだ測っていません。計測スクリプトは [`scripts/audio/`](./scripts/audio/) にあります。
+- **HDMI 出力の遅延:** 12/08 ビルドの ROM では、`hdmi_out` のルートに `raw_out` がありません。別のモジュール `hdmi_raw_out_fix` v1.0 で足しています。このモジュールは起動のたびに ROM の XML を読み、`hdmi_out` に `raw_out` が無いときだけ足して bind mount します。ROM 側で入れば、何もしません。HDMI での遅延はまだ測っていません。計測スクリプトは [`scripts/audio/`](./scripts/audio/) にあります。
 
 ## 中身
 

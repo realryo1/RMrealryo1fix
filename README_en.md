@@ -11,14 +11,14 @@ The GPS, low-latency audio output (`raw_out`) and reverse wireless charging fixe
 | Issue | Status |
 |---|---|
 | GPS never gets a fix (duplicate `xtra-daemon`) | Fixed in the ROM |
-| Rhythm-game audio lag (no `raw_out`) | Fixed in the ROM. The HDMI route has it too (not measured yet) |
+| Rhythm-game audio lag (no `raw_out`) | Fixed in the ROM for speaker, wired and USB. **Not for HDMI output** |
 | Reverse wireless charging unavailable | Fixed in the ROM (PowerShare tile). The quick-settings tile has issues (out of scope for this repository) |
 | Front-camera photos tinted green | **Open.** Not in the ROM |
 
 ## Open issues
 
 - **Front-camera green tint:** `com.qti.feature2.gs.sm8850.so` in the 12/08 build is identical to the 10/10 build and unpatched. The v4.0 module's patch ([`archive/module/apply.sh`](./archive/module/apply.sh)) still applies. Cause and fix: [`docs/frontcam_handoff.md`](./docs/frontcam_handoff.md).
-- **HDMI output latency:** the 12/08 build adds `raw_out` to the `hdmi_out` route. Latency over HDMI has not been measured yet. Measurement scripts are in [`scripts/audio/`](./scripts/audio/).
+- **HDMI output latency:** in the 12/08 ROM the `hdmi_out` route still has no `raw_out`. A separate module, `hdmi_raw_out_fix` v1.0, adds it: on every boot it reads the ROM's XML and, only if `hdmi_out` lacks `raw_out`, adds it and bind-mounts the result. It does nothing once the ROM has it. Latency over HDMI has not been measured yet. Measurement scripts are in [`scripts/audio/`](./scripts/audio/).
 
 ## Contents
 
