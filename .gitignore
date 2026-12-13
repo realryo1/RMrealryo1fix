@@ -34,3 +34,6 @@ mikusplash/
 prsk/
 esimfix/
 RMStrata/
+
+# Build output
+dist/

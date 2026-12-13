@@ -1,0 +1,58 @@
+name: build module
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "module/**"
+      - "scripts/build_module.py"
+      - ".github/workflows/build.yml"
+    tags:
+      - "[0-9][0-9][0-9][0-9][0-9][0-9]"
+  pull_request:
+    paths:
+      - "module/**"
+      - "scripts/build_module.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check shell scripts
+        run: |
+          for f in module/*.sh; do sh -n "$f"; done
+
+      - name: Build ZIP
+        id: build
+        run: python scripts/build_module.py
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RM_EvoX_realryo1Module_${{ steps.build.outputs.version }}
+          path: ${{ steps.build.outputs.zip }}
+
+      - name: Publish release
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+          VERSION: ${{ steps.build.outputs.version }}
+          ZIP: ${{ steps.build.outputs.zip }}
+        run: |
+          if [ "$TAG" != "$VERSION" ]; then
+            echo "tag $TAG does not match module.prop version $VERSION" >&2
+            exit 1
+          fi
+          notes="docs/release/$VERSION.md"
+          [ -f "$notes" ] || { echo "missing $notes" >&2; exit 1; }
+          gh release create "$TAG" "$ZIP" --title "RM EvoX realryo1 Module $VERSION" --notes-file "$notes"

@@ -1,0 +1,6 @@
+id=rm_evox_realryo1
+name=RM EvoX realryo1 Module
+version=261214
+versionCode=261214
+author=realryo1
+description=RedMagic 11 Pro (NX809J) の EvolutionX 向け。HDMI 出力に低遅延出力 raw_out を足し、インカメラ写真の緑被りを直す。どちらも起動時に ROM のファイルを確かめ、必要なときだけ当てる。

@@ -11,7 +11,7 @@ EvolutionX 2026-12-08 ビルドで ROM に取り込まれ、解決した件の�
 - [`module/`](./module/) … ZIP の中身
 - [`build_ksu_module.py`](./build_ksu_module.py) … `module/` から ZIP を作る
 
-インカメラのパッチ（`module/apply.sh`）は、12/08 ビルドでもまだ必要です（[`../docs/rom_20261208.md`](../docs/rom_20261208.md) の 5）。
+インカメラのパッチ（`module/apply.sh`）は 12/08 ビルドでもまだ必要なので、トップの `module/frontcam.sh` に移しました。
 
 ## 作業ログ
 

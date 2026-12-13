@@ -1,6 +1,6 @@
 # インカメラ写真の緑被り: 調査記録
 
-**状態（2026-12-14）:** 未解決。EvolutionX 2026-12-08 ビルドに修正は入っていない。`com.qti.feature2.gs.sm8850.so` は 10/10 ビルドと同じ（1545632 バイト、0xd4e24 が `eb 03 17 2a`）なので、v4.0 モジュールのパッチ（[`archive/module/apply.sh`](../archive/module/apply.sh)）はそのまま当たる。v4.0 モジュールはほかの修正が ROM と重なるため外してあり、今はパッチが当たっていない。
+**状態（2026-12-14）:** モジュールで修正。EvolutionX 2026-12-08 ビルドの ROM に修正は入っていない。`com.qti.feature2.gs.sm8850.so` は 10/10 ビルドと同じ（1545632 バイト、0xd4e24 が `eb 03 17 2a`）なので、v4.0 モジュールのパッチ（[`archive/module/apply.sh`](../archive/module/apply.sh)）はそのまま当たる。v4.0 モジュールはほかの修正が ROM と重なるため外し、同じパッチを `RM_EvoX_realryo1Module` 261214（`module/frontcam.sh`）に移した。
 
 **状態（2026-11-11）:** 色は修正済み。KernelSU モジュール `gps_incamera_fix` v2.0 が、2026-10-10 ビルドの `com.qti.feature2.gs.sm8850.so` で `GetNZSLSnapshotFlag` の nzsl flags を 0 にする（6 章 B）。写真は 2304×1728 で現像してから 4608×3456 に拡大する。細かい模様はフル読み出しより柔らかくなる。センサーは Quad Bayer で光学解像度は 4MP 相当だが、ストックとの差は未計測（6 章 A）。パッチは全カメラ共通の `GetNZSLSnapshotFlag` なので、同じフラグを使うアウトカメラ高解像度モードも 4MP 側に落ちうる。通常のアウトカメラ写真はこの経路を通らない。高解像度モードはパッチ後未確認。OFE に WB を掛けさせる案（6 章 C）は未実施。
 
