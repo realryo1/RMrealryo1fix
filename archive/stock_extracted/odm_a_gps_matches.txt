@@ -1,0 +1,2 @@
+ft=1 size=      1326 dl=2 nid=        53 /etc/build.prop
+ft=1 size=      1124 dl=2 nid=     25020 /etc/vintf/manifest.xml

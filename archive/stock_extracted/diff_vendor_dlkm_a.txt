@@ -1,0 +1,37 @@
+=== vendor_dlkm_a ===
+--- REMOVED IN EVOX (3) ---
+  [-] /lib/modules/modules.blocklist (size=1325)
+  [-] /lib/modules/qca_cld3_peach_v2_jp.ko (size=18648616)
+  [-] /lib/modules/system_dlkm.modules.blocklist (size=241)
+
+--- ADDED IN EVOX (4) ---
+  [+] /lib/modules/fp_goodix.ko (size=62088)
+  [+] /lib/modules/zlog_common.ko (size=34712)
+  [+] /lib/modules/zlog_exception.ko (size=28984)
+  [+] /lib/modules/zlog_test.ko (size=31608)
+
+--- SIZE/TYPE CHANGED (24) ---
+  [*] /etc/NOTICE.xml.gz (stock=37360 -> evox=4215)
+  [*] /etc/build.prop (stock=948 -> evox=904)
+  [*] /lib/modules (stock=8566 -> evox=8563)
+  [*] /lib/modules/camera.ko (stock=7121848 -> evox=7120136)
+  [*] /lib/modules/cnss2.ko (stock=1002144 -> evox=1002056)
+  [*] /lib/modules/frpc-adsprpc.ko (stock=338080 -> evox=326080)
+  [*] /lib/modules/ipam.ko (stock=6314680 -> evox=6315352)
+  [*] /lib/modules/mbhc_dlkm.ko (stock=89792 -> evox=87792)
+  [*] /lib/modules/modules.dep (stock=53881 -> evox=54190)
+  [*] /lib/modules/modules.load (stock=9722 -> evox=5066)
+  [*] /lib/modules/msm_drm.ko (stock=5724024 -> evox=5724192)
+  [*] /lib/modules/msm_kgsl.ko (stock=3206544 -> evox=3206280)
+  [*] /lib/modules/qca_cld3_peach_v2.ko (stock=20601928 -> evox=20601600)
+  [*] /lib/modules/qcom_q6v5.ko (stock=37688 -> evox=39488)
+  [*] /lib/modules/qti_battery_charger.ko (stock=128528 -> evox=130792)
+  [*] /lib/modules/repeater-qti-pmic-eusb2.ko (stock=39168 -> evox=27576)
+  [*] /lib/modules/snd-usb-audio-qmi.ko (stock=76224 -> evox=74456)
+  [*] /lib/modules/st54jnfc.ko (stock=49040 -> evox=50488)
+  [*] /lib/modules/synx-driver.ko (stock=437712 -> evox=437688)
+  [*] /lib/modules/wcd939x_dlkm.ko (stock=295400 -> evox=295704)
+  [*] /lib/modules/zte_fingerprint.ko (stock=60608 -> evox=62600)
+  [*] /lib/modules/zte_led.ko (stock=98168 -> evox=97712)
+  [*] /lib/modules/zte_misc.ko (stock=37816 -> evox=36056)
+  [*] /lib/modules/zte_tpd.ko (stock=613616 -> evox=633536)

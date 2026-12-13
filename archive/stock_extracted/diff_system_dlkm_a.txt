@@ -1,0 +1,8 @@
+=== system_dlkm_a ===
+--- REMOVED IN EVOX (0) ---
+
+--- ADDED IN EVOX (0) ---
+
+--- SIZE/TYPE CHANGED (2) ---
+  [*] /etc/NOTICE.xml.gz (stock=37323 -> evox=4213)
+  [*] /etc/build.prop (stock=948 -> evox=904)

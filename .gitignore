@@ -1,13 +1,16 @@
-# ROM images (large proprietary files)
+# ROM / kernel kits (large proprietary files, EDL loaders, third-party builds)
 1_stock20images/
-EvolutionX-*/
+*EvolutionX-*/
+*NX809J-A17-kernel-*/
 *.img
 
 # Raw device logs & diagnostics (contain location coordinates / device identifiers)
 logs/
 
-# Local extracted files & temporary scripts
-archive/
+# Device state databases pulled from the phone (archive/device_etc/*.sqlite etc.)
+*.sqlite
+*.sqlite-*
+*.db
 
 # Python cache
 __pycache__/
@@ -21,13 +24,13 @@ __pycache__/
 *.png
 *.mp4
 *.apk
+*.wav
 logcat*.txt
+!docs/images/*.png
+!archive/docs/images/*.png
+
+# Private / separate projects
 mikusplash/
 prsk/
-!docs/images/*.png
 esimfix/
 RMStrata/
-NX809J-A17-kernel-KSUN33496-SuSFS240-NOBBG-20261207/
-2.1_EvolutionX-NX809J-A17-20261208-FullGApps/
-2.2_NX809J-A17-kernel-KSUN33496-SuSFS240-NOBBG-20261207/
-OLD_EvolutionX-NX809J-A17-20261010-MinimalGApps/

@@ -2,7 +2,7 @@
 import zipfile
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent
 MOD = ROOT / "module"
 NAMES = [
     "module.prop",

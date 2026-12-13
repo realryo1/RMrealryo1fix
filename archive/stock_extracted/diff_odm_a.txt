@@ -1,0 +1,17 @@
+=== odm_a ===
+--- REMOVED IN EVOX (4) ---
+  [-] /etc/selinux/precompiled_sepolicy (size=1572888)
+  [-] /etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256 (size=65)
+  [-] /etc/selinux/precompiled_sepolicy.product_sepolicy_and_mapping.sha256 (size=65)
+  [-] /etc/selinux/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256 (size=65)
+
+--- ADDED IN EVOX (5) ---
+  [+] /etc/init (size=141)
+  [+] /etc/init/dt2w_uewake_arm.rc (size=1145)
+  [+] /etc/init/fp_uewake_arm.rc (size=308)
+  [+] /etc/init/init.NX809J.rc (size=4400)
+  [+] /etc/init/redmagic_hw_arm.rc (size=22115)
+
+--- SIZE/TYPE CHANGED (2) ---
+  [*] /etc (stock=250 -> evox=266)
+  [*] /etc/selinux (stock=484 -> evox=248)

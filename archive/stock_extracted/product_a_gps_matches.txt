@@ -1,0 +1,9 @@
+ft=2 size=        79 dl=2 nid=       319 /app/GoogleLocationHistory
+ft=1 size=   2720602 dl=3 nid=   5751863 /app/GoogleLocationHistory/GoogleLocationHistory.apk
+ft=2 size=        44 dl=2 nid=   6381158 /app/GoogleLocationHistory/oat
+ft=2 size=       103 dl=2 nid=   6381161 /app/GoogleLocationHistory/oat/arm64
+ft=1 size=     33712 dl=3 nid=   6381166 /app/GoogleLocationHistory/oat/arm64/GoogleLocationHistory.odex
+ft=1 size=     32588 dl=3 nid=   6381169 /app/GoogleLocationHistory/oat/arm64/GoogleLocationHistory.vdex
+ft=1 size=      2838 dl=2 nid=  47065889 /etc/build.prop
+ft=2 size=        67 dl=2 nid=  57971452 /etc/vintf/manifest
+ft=1 size=       319 dl=2 nid=  57972071 /etc/vintf/manifest/vendor.qti.qvirt-service.xml
