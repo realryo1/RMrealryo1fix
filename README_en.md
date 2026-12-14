@@ -22,7 +22,7 @@ Get the latest `RM_EvoX_realryo1Module_YYMMDD.zip` from [Releases](https://githu
 | | |
 |---|---|
 | Device | RedMagic 11 Pro (`NX809J`) |
-| ROM | EvolutionX A17, tested on 2026-12-08 |
+| ROM | EvolutionX A17, tested on the 2026-12-08 build with a NOBBG kernel (baseband_guard removed) |
 | Root | KernelSU (tested). Magisk / APatch untested |
 
 Install:

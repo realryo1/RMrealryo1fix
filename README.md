@@ -22,7 +22,7 @@ RedMagic 11 Pro（`NX809J`）で EvolutionX A17 を使うときの不具合の�
 | 項目 | 内容 |
 |---|---|
 | 端末 | RedMagic 11 Pro（`NX809J`） |
-| ROM | EvolutionX A17 / 2026-12-08 で確認 |
+| ROM | EvolutionX A17 / 2026-12-08 ビルド + NOBBG カーネル（baseband_guard を外したもの）で動作確認 |
 | root | KernelSU（確認済み）。Magisk / APatch は未確認 |
 
 入れ方:
