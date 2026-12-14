@@ -17,7 +17,7 @@ RedMagic 11 Pro（`NX809J`）で EvolutionX A17 を使うときの不具合の�
 
 ## モジュール
 
-[Releases](https://github.com/realryo1/rmGPSfix/releases) から `RM_EvoX_realryo1Module_YYMMDD.zip` の最新版を取ってください。ファイル名の数字は版（年月日）です。
+[Releases](https://github.com/realryo1/RMrealryo1fix/releases) から `RM_EvoX_realryo1Module_YYMMDD.zip` の最新版を取ってください。ファイル名の数字は版（年月日）です。
 
 | 項目 | 内容 |
 |---|---|

@@ -17,7 +17,7 @@ The GPS, low-latency audio output (`raw_out`) and reverse wireless charging fixe
 
 ## Module
 
-Get the latest `RM_EvoX_realryo1Module_YYMMDD.zip` from [Releases](https://github.com/realryo1/rmGPSfix/releases). The number is the version (year, month, day).
+Get the latest `RM_EvoX_realryo1Module_YYMMDD.zip` from [Releases](https://github.com/realryo1/RMrealryo1fix/releases). The number is the version (year, month, day).
 
 | | |
 |---|---|
